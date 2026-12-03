@@ -37,6 +37,7 @@ export interface Line extends TextBase {
   elements: Element[];
 }
 
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type -- named type for the public API docs
 export interface Element extends TextBase {}
 
 export interface TextBase {
