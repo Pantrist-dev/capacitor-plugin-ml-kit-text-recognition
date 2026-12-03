@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [9.0.0](https://github.com/Pantrist-dev/capacitor-plugin-ml-kit-text-recognition/compare/v8.1.1...v9.0.0) (2026-12-03)
+
+### ⚠ BREAKING CHANGES
+
+* **cap-9:** migrate to capacitor 9
+
+### Features
+
+* **cap-9:** migrate to capacitor 9 ([41eae03](https://github.com/Pantrist-dev/capacitor-plugin-ml-kit-text-recognition/commit/41eae034bfa170728754173eca4b07a6d63cd17a))
+* **ios:** support Swift Package Manager ([bd1db0e](https://github.com/Pantrist-dev/capacitor-plugin-ml-kit-text-recognition/commit/bd1db0ef86d942321207b1273142e7685881562f)), references [googlesamples/mlkit#821](https://github.com/Pantrist-dev/capacitor-plugin-ml-kit-text-recognition/issues/821)
+
 ### [8.1.1](https://github.com/Pantrist-dev/capacitor-plugin-ml-kit-text-recognition/compare/v8.1.0...v8.1.1) (2026-09-23)
 
 
