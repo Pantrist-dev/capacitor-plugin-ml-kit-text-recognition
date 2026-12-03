@@ -3,21 +3,20 @@ import PackageDescription
 
 let package = Package(
     name: "PantristCapacitorPluginMlKitTextRecognition",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapacitorPluginMlKitTextRecognitionPlugin",
             targets: ["CapacitorPluginMlKitTextRecognitionPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", branch: "8.5.1")
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0")
     ],
     targets: [
         .target(
             name: "CapacitorPluginMlKitTextRecognitionPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm")
+                .product(name: "Capacitor", package: "capacitor")
             ],
             path: "ios/Sources/CapacitorPluginMlKitTextRecognitionPlugin"),
         .testTarget(
