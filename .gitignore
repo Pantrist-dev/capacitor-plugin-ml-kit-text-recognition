@@ -62,3 +62,7 @@ captures
 
 Package.resolved
 .build
+# Swift Package Manager
+/Packages
+.swiftpm
+DerivedData
