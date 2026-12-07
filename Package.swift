@@ -14,7 +14,7 @@ let package = Package(
             targets: ["CapacitorPluginMlKitTextRecognitionPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.1.0"),
         .package(url: "https://github.com/d-date/google-mlkit-swiftpm.git", exact: "9.0.4")
     ],
     targets: [
